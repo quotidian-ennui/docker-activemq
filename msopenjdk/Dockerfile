@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:7c0e9ea1884ccc0af6dccec0c4189984fda0d0ba1f0030022ed2917e1ef27706
+FROM mcr.microsoft.com/openjdk/jdk:25-ubuntu@sha256:0a6ec55d50618f49e193cf230dee3671cbff21a45c21f26ccc7676f209bf6338
 
 ARG BASE_URL=https://repo1.maven.org/maven2/org/apache/activemq/apache-activemq
 ARG ACTIVEMQ_VERSION=6.4.0
